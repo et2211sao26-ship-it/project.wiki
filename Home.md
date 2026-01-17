@@ -1,6 +1,6 @@
 ### 1. Главная страница (Home)
 
-**URL:** `https://github.com/[ваш-username]/project/wiki`
+**URL:** `https://github.com/et2211sao26-ship-it/project/wiki`
 
 **Содержание:**
 ```markdown
