@@ -12,5 +12,5 @@
 -  Оценка идей https://github.com/et2211sao26-ship-it/project/wiki/Оценка-идей 
 -  Команда разработки https://github.com/et2211sao26-ship-it/project/wiki/Команда
 -  Разработка https://github.com/et2211sao26-ship-it/project/wiki/Разработка
--  Функциональные требования
--  Нефункциональные требования
+-  Функциональные требования https://github.com/et2211sao26-ship-it/project/wiki/Функциональные-требования
+-  Нефункциональные требования https://github.com/et2211sao26-ship-it/project/wiki/Нефункциональные-требования
