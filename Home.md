@@ -8,7 +8,9 @@
 ### https://github.com/et2211sao26-ship-it
 
 ## Навигация по Wiki
-- [Генерация идей]https://github.com/et2211sao26-ship-it/project/wiki/Генерация-идей
-- [Оценка идей]https://github.com/et2211sao26-ship-it/project/wiki/Оценка-идей 
-- [Команда разработки]https://github.com/et2211sao26-ship-it/project/wiki/Команда
-- [Разработка]https://github.com/et2211sao26-ship-it/project/wiki/Разработка
+-  Генерация идей https://github.com/et2211sao26-ship-it/project/wiki/Генерация-идей
+-  Оценка идей https://github.com/et2211sao26-ship-it/project/wiki/Оценка-идей 
+-  Команда разработки https://github.com/et2211sao26-ship-it/project/wiki/Команда
+-  Разработка https://github.com/et2211sao26-ship-it/project/wiki/Разработка
+-  Функциональные требования
+-  Нефункциональные требования
