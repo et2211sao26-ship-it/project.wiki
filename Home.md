@@ -14,3 +14,5 @@
 ## Навигация по Wiki
 - [Генерация идей]https://github.com/et2211sao26-ship-it/project/wiki/Генерация-идей - три идеи проекта
 - [Оценка идей]https://github.com/et2211sao26-ship-it/project/wiki/Оценка-идей - экспертная оценка и выбор
+- [Команда разработки]https://github.com/et2211sao26-ship-it/project/wiki/Команда
+- [Разработка]https://github.com/et2211sao26-ship-it/project/wiki/Разработка
