@@ -1,2 +1,2 @@
-<img width="1200" height="864" alt="chart" src="https://github.com/user-attachments/assets/d2c2d859-e96f-4d96-8310-5813c0224083" />
+<img width="1200" height="864" alt="chart (1)" src="https://github.com/user-attachments/assets/27ac9fd0-6923-427e-8332-3727024c6cec" />
 Визуализации количества задач 
